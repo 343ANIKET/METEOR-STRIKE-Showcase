@@ -28,13 +28,13 @@ The only way to survive the swarm… is to **adapt your build on the fly**.
 Explore the action of Meteor Strike through these in-game screenshots.
 
 <p align="center">
-  <img src="https://github.com/343ANIKET/meteor-strike/raw/main/screenshots/MS1.png" width="49%" />
-  <img src="https://github.com/343ANIKET/meteor-strike/raw/main/screenshots/MS2.png" width="49%" />
+  <img src="https://github.com/343ANIKET/METEOR-STRIKE-Showcase/raw/main/screenshots/MS1.png" width="49%" />
+  <img src="https://github.com/343ANIKET/METEOR-STRIKE-Showcase/raw/main/screenshots/MS2.png" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/343ANIKET/meteor-strike/raw/main/screenshots/MS3.png" width="49%" />
-  <img src="https://github.com/343ANIKET/meteor-strike/raw/main/screenshots/MS4.png" width="49%" />
+  <img src="https://github.com/343ANIKET/METEOR-STRIKE-Showcase/raw/main/screenshots/MS3.png" width="49%" />
+  <img src="https://github.com/343ANIKET/METEOR-STRIKE-Showcase/raw/main/screenshots/MS4.png" width="49%" />
 </p>
 
 ---
