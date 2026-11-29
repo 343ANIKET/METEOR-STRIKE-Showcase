@@ -14,8 +14,12 @@ The only way to survive the swarm… is to **adapt your build on the fly**.
 
 ## 🎮 Play the Game
 
-[**▶ Download & Play Meteor Strike (Latest Release)**](https://github.com/343ANIKET/meteor-strike/releases/latest)  
 [**▶ Play Meteor Strike on itch.io**](https://apexinteractive.itch.io/meteor-strike)
+
+## Download
+[![Download Meteor Strike v1.0](https://img.shields.io/badge/Download-Meteor%20Strike%20v1.0%20(Windows)-brightgreen?style=for-the-badge)](https://github.com/343ANIKET/METEOR-STRIKE-Showcase/releases/latest/download/Meteor_Strike_Version1.0.zip)
+
+*Extract the `.zip` file after downloading and run `MeteorStrike.exe`.*
 
 ---
 
